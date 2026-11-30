@@ -1,12 +1,15 @@
 {
-  "name": "HaulLedger — Truck Tax Tracker",
+  "name": "HaulLedger: Truck Tax Tracker",
   "short_name": "HaulLedger",
-  "description": "Trucker tax tracking for iPhone — settlements, IFTA, per diem, and Schedule C export.",
+  "description": "Tax and bookkeeping app for owner-operator truck drivers.",
   "start_url": "/haulledger-site/",
   "scope": "/haulledger-site/",
-  "display": "standalone",
-  "background_color": "#f6f4ef",
-  "theme_color": "#0D7377",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#0a4a97",
   "lang": "en-US",
-  "icons": []
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
 }
