@@ -1,177 +1,186 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>HaulLedger Support — Trucker Tax Tracker Help, IFTA &amp; Per Diem FAQ</title>
-<meta name="description" content="HaulLedger support and FAQ. How to track loaded miles, log settlement statements, run the IFTA quarterly calculator, claim the $69/day trucker per diem, scan receipts, restore purchases, and cancel your subscription." />
-<meta name="keywords" content="HaulLedger support, trucker tax app help, IFTA quarterly calculator how to, per diem trucker FAQ, settlement statement help, restore purchases trucker app, cancel HaulLedger subscription" />
-<meta name="author" content="Andrew Titus" />
-<meta name="robots" content="index,follow" />
-<meta name="theme-color" content="#0D7377" />
-<link rel="canonical" href="https://alexandra767.github.io/haulledger-site/support.html" />
-
-<!-- Open Graph -->
-<meta property="og:type" content="article" />
-<meta property="og:site_name" content="HaulLedger" />
-<meta property="og:url" content="https://alexandra767.github.io/haulledger-site/support.html" />
-<meta property="og:title" content="HaulLedger — Support &amp; FAQ" />
-<meta property="og:description" content="Help with HaulLedger — the trucker tax tracker for iPhone. IFTA, per diem, settlements, Schedule C." />
-<meta property="og:image" content="https://alexandra767.github.io/haulledger-site/img/og-banner.png" />
-<meta property="og:image:alt" content="HaulLedger — trucker tax tracker for iPhone" />
-<meta property="og:locale" content="en_US" />
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="HaulLedger — Support &amp; FAQ" />
-<meta name="twitter:description" content="IFTA, per diem, settlements, receipts — answered. iPhone trucker tax tracker." />
-<meta name="twitter:image" content="https://alexandra767.github.io/haulledger-site/img/og-banner.png" />
-
-<!-- FAQ structured data for rich results -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How do I start tracking miles in HaulLedger?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Open HaulLedger > Trips > Start trip. Grant the Location permission when iOS asks. HaulLedger logs your route, detects state-line crossings for IFTA, and splits mileage into loaded, empty, and bobtail."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does the IFTA quarterly calculator work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "HaulLedger combines fuel receipts (gallons purchased per state) with your trip log (miles driven per state) to compute average MPG, tax owed, and net refund or balance per jurisdiction for each quarter."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is the trucker per diem calculated?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The IRS lets transportation workers under hours-of-service rules deduct $69 per day for meals and incidental expenses when away from your tax home overnight, at 80% deductibility. HaulLedger detects overnights from your trip log and applies the rate, with the IRS 75% partial-day rule for departure and return days."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I restore purchases on a new iPhone?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sign in to the same Apple ID you used to subscribe, then open HaulLedger > Settings > Restore Purchases."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I cancel my HaulLedger subscription?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "iOS Settings > tap your name > Subscriptions > HaulLedger > Cancel Subscription. You keep access until the end of the current billing period."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does HaulLedger work for W-2 company drivers?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Partially. Most W-2 driver expenses are no longer deductible under the 2017 Tax Cuts and Jobs Act. HaulLedger is most valuable for 1099 owner-operators and lease-purchase drivers who file Schedule C."
-      }
-    }
-  ]
-}
-</script>
-<style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
-    margin: 0;
-    padding: 48px 24px;
-    color: #1a2a2c;
-    background: #f6f4ef;
-    line-height: 1.65;
-  }
-  .container { max-width: 720px; margin: 0 auto; }
-  h1 { color: #0D7377; font-family: ui-serif, "Iowan Old Style", Georgia, serif; font-size: 36px; letter-spacing: -0.02em; }
-  h2 { margin-top: 36px; color: #324247; font-family: ui-serif, "Iowan Old Style", Georgia, serif; font-size: 22px; }
-  a { color: #0D7377; font-weight: 500; }
-  strong { color: #0a1a1c; }
-  .faq { margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid rgba(10, 26, 28, 0.10); }
-  .faq strong { font-size: 16px; }
-  .faq p { margin: 6px 0 0; }
-  .back { display: inline-block; margin-top: 32px; color: #324247; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HaulLedger help</title>
+<meta name="description" content="How to use HaulLedger: settlements, fuel, trip tracking, per diem, IFTA, quarterly tax, exports, subscriptions and your data.">
+<meta name="theme-color" content="#0a4a97">
+<link rel="canonical" href="https://alexandra767.github.io/haulledger-site/support.html">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
-<div class="container">
-  <h1>Support</h1>
-  <p>Need help with HaulLedger? Email <a href="mailto:gigledger.help@gmail.com">gigledger.help@gmail.com</a> and we'll respond within 24 hours. Please include your iOS version and a short description of what you were doing when the issue happened.</p>
-
-  <h2>Frequently asked</h2>
-
-  <div class="faq">
-    <strong>How do I start tracking miles?</strong>
-    <p>Open HaulLedger &gt; Trips &gt; <em>Start trip</em>. Grant the Location permission when iOS asks (it requests "Always Allow" so trips keep recording when the phone is in the dash mount). HaulLedger logs your route, detects state-line crossings for IFTA, and computes loaded · empty · bobtail mileage when you mark each trip's status. Stop the trip and it's filed automatically.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon-64.png" alt="" width="34" height="34">HaulLedger</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="./#features">Features</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="support.html" aria-current="page">Help</a>
+    </nav>
+    <a class="btn small get" href="https://apps.apple.com/us/app/haulledger-truck-tax-tracker/id6771089775">Get the app</a>
   </div>
+</header>
 
-  <div class="faq">
-    <strong>How do I log a settlement statement?</strong>
-    <p>Open HaulLedger &gt; Settlements &gt; <em>+ New settlement</em>. Enter the week-ending date, then add each line item: linehaul, detention, fuel surcharge, lease payment, insurance, ELD, lumper, Comdata fees, etc. HaulLedger remembers your recurring deductions so the next settlement is mostly tap-to-confirm.</p>
+<main id="main" class="page">
+  <div class="wrap">
+    <h1>Help</h1>
+    <div class="prose">
+      <p>Email <a href="mailto:support@gigledger.org">support@gigledger.org</a> and you'll hear back within a day. It helps to include your iPhone model, your iOS version and what you were doing when the problem happened.</p>
+    </div>
+    <nav class="toc" aria-label="On this page">
+      <a href="#records">Logging your records</a>
+      <a href="#miles">Miles and per diem</a>
+      <a href="#taxes">Taxes and exports</a>
+      <a href="#account">Subscription and data</a>
+    </nav>
+
+    <h2 id="records">Logging your records</h2>
+    <div class="faq">
+      <details>
+        <summary>How do I log a settlement?</summary>
+        <div class="answer">
+          <p>Tap Log Settlement on the Dashboard, or open the Earnings tab, tap Settlements, then tap +. Enter the period, gross pay, loads and miles, and each deduction the carrier took. You can also scan the settlement sheet with your camera; check the amounts it reads before you save.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I add fuel?</summary>
+        <div class="answer">
+          <p>Tap Add Fuel on the Dashboard, or go to Settings and tap Fuel Tracking. Enter the gallons, price and state for each fill-up. The state matters: it feeds your IFTA worksheet.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I scan a receipt?</summary>
+        <div class="answer">
+          <p>On the Expenses tab, tap + and choose Scan. HaulLedger reads the amount and date on your iPhone; nothing is uploaded. Check them, pick a category and save. Each category matches a line on Schedule C.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Where do regular bills like the truck payment go?</summary>
+        <div class="answer">
+          <p>In Settings, open Recurring Expenses and add the bill with how often it's due. HaulLedger logs it on its schedule. Turning a recurring bill off leaves the entries already logged in place.</p>
+          <p>For a truck you're buying, the loan payment itself isn't deductible. The interest is, and the truck is depreciated. A lease or rental payment is deductible.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="miles">Miles and per diem</h2>
+    <div class="faq">
+      <details>
+        <summary>How does automatic trip tracking work?</summary>
+        <div class="answer">
+          <p>Go to Settings, tap Auto-Tracking and turn it on. When iOS asks, allow Location "Always" and Motion &amp; Fitness. Trips then record themselves while you drive, and you mark each one business or personal. You can also add a trip by hand on the Mileage tab.</p>
+          <p>Low Power Mode and "While Using" location access can stop trips from recording in the background.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How is per diem counted?</summary>
+        <div class="answer">
+          <p>On each trip that kept you away from home overnight, turn on "Slept away from home". HaulLedger counts those days at the IRS transportation-worker rate, $80 a day since October 1, 2024 ($69 before that), and applies the 80% limit for drivers under DOT hours-of-service rules. Same-day runs don't count.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Can I use the standard mileage rate?</summary>
+        <div class="answer">
+          <p>For a semi, in practice no, and for any vehicle never once depreciation has been taken on it. HaulLedger uses actual expenses for trucks. If you run hotshot with a pickup you never depreciated, you can choose standard mileage in Settings under Deduction Method.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="taxes">Taxes and exports</h2>
+    <div class="faq">
+      <details>
+        <summary>How does the IFTA worksheet work?</summary>
+        <div class="answer">
+          <p>On the Taxes tab, open IFTA Calculator and choose the quarter. Enter the miles you drove and the gallons you bought in each state. HaulLedger works out your MPG, the tax owed or credited per state and the net total. Fuel tax rates change every quarter, so check them against the <a href="https://www.iftach.org/taxmatrix4/Taxmatrix.php">IFTA rate table</a> before you file.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How are quarterly estimates worked out?</summary>
+        <div class="answer">
+          <p>On the Taxes tab, open Quarterly Estimates. HaulLedger estimates income tax and self-employment tax from your net profit so far and shows what's due by each deadline. Record each payment you make and the remaining quarters adjust.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I get my numbers to my tax preparer?</summary>
+        <div class="answer">
+          <p>On the Taxes tab, open Tax Prep Package for a packet with your Schedule C totals and the detail behind them. In Settings, Export Data gives you spreadsheet (CSV) files of your earnings, miles and expenses. Send either from the share sheet.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Does HaulLedger file my return?</summary>
+        <div class="answer">
+          <p>No. It keeps your records and does the math. You or your tax preparer file the return, and it's worth having a professional check the numbers.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2 id="account">Subscription and data</h2>
+    <div class="faq">
+      <details>
+        <summary>How does the free trial work?</summary>
+        <div class="answer">
+          <p>Every feature is free for 14 days, with no card needed. Nothing is charged when the trial ends. To keep going, pick the monthly ($14.99) or yearly ($99.99) plan. Your records stay put either way.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I restore my subscription on a new iPhone?</summary>
+        <div class="answer">
+          <p>Sign in with the same Apple Account you subscribed with. Open the plans screen from Settings, under Subscription, and tap Restore Purchases.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I cancel?</summary>
+        <div class="answer">
+          <p>Open your iPhone's Settings, tap your name, then Subscriptions, then HaulLedger. You keep access until the end of the period you've paid for. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Will my records move to a new iPhone?</summary>
+        <div class="answer">
+          <p>Yes, if you're signed in to iCloud. HaulLedger keeps a copy in your own private iCloud, so your records come back when you sign in to HaulLedger on the new iPhone with the same Apple Account.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I turn off usage stats?</summary>
+        <div class="answer">
+          <p>In Settings, turn off "Share anonymous usage stats". The counts never include amounts, names, places or anything you type. The <a href="privacy.html#usage">privacy policy</a> lists exactly what they contain.</p>
+        </div>
+      </details>
+      <details>
+        <summary>How do I delete my data?</summary>
+        <div class="answer">
+          <p>In Settings, tap Delete Account &amp; Data. That removes your records from your iPhone and your iCloud and stops trip tracking. It can't be undone, so export anything you want to keep first.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Is there an iPad or Android version?</summary>
+        <div class="answer"><p>Not yet. HaulLedger is an iPhone app.</p></div>
+      </details>
+    </div>
   </div>
+</main>
 
-  <div class="faq">
-    <strong>How does the IFTA quarterly calculator work?</strong>
-    <p>HaulLedger combines your fuel receipts (gallons purchased per state) with your trip log (miles driven per state) to compute average MPG, tax owed, and net refund or balance due for each jurisdiction. Open IFTA &gt; <em>Quarter ▾</em> to pick a quarter; the worksheet is printable or exportable as CSV for your filing.</p>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="img/icon-64.png" alt="" width="34" height="34">HaulLedger</a>
+      <p style="margin-top:10px">Made by Andrew Titus. Questions: <a href="mailto:support@gigledger.org">support@gigledger.org</a></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="support.html">Help</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="https://apps.apple.com/us/app/haulledger-truck-tax-tracker/id6771089775">App Store</a>
+    </nav>
+    <p class="fine">© 2026 Andrew Titus. Not affiliated with the IRS, IFTA, Inc. or any carrier.</p>
   </div>
-
-  <div class="faq">
-    <strong>How is per diem calculated?</strong>
-    <p>The IRS lets transportation workers under hours-of-service rules deduct $69 per day (transportation industry rate, U.S. travel) for meals and incidental expenses when you're <strong>away from your tax home overnight</strong>, at 80% deductibility. HaulLedger detects overnights from your trip log and applies the rate. Partial-travel days (departure and return days) are billed at 75% per the IRS partial-day rule. You can manually toggle any day if a stop was personal.</p>
-  </div>
-
-  <div class="faq">
-    <strong>Can I scan receipts?</strong>
-    <p>Yes. Expenses &gt; <em>+ Add expense</em> &gt; <em>Scan</em>. The OCR runs on-device, no upload. HaulLedger pulls the amount, date, and (when present) the state. Tag the receipt to a Schedule C category — Fuel, Repairs &amp; Maint, Insurance, Tolls &amp; Scales, etc. — and it's filed.</p>
-  </div>
-
-  <div class="faq">
-    <strong>How do I restore purchases on a new iPhone?</strong>
-    <p>Sign in to the same Apple ID you used to subscribe. Open HaulLedger &gt; Settings &gt; <em>Restore Purchases</em>. StoreKit checks your subscription against the App Store and unlocks the app within a few seconds.</p>
-  </div>
-
-  <div class="faq">
-    <strong>How do I cancel my subscription?</strong>
-    <p>iOS Settings &gt; tap your name at the top &gt; Subscriptions &gt; HaulLedger &gt; Cancel Subscription. You keep access until the end of your current billing period. Apple handles refunds (<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>).</p>
-  </div>
-
-  <div class="faq">
-    <strong>Does HaulLedger work for company drivers (W-2)?</strong>
-    <p>Partially. Most W-2 driver expenses are no longer deductible under the 2017 Tax Cuts and Jobs Act (the unreimbursed-employee-expense deduction was suspended through 2025). HaulLedger is most valuable for 1099 drivers — owner-operators and lease-purchase operators — who file Schedule C. W-2 drivers can still use HaulLedger to track reimbursable expenses and per-diem allowances paid by their carrier.</p>
-  </div>
-
-  <div class="faq">
-    <strong>Can I export my data to my CPA?</strong>
-    <p>Yes. Reports &gt; <em>Schedule C export</em> produces a PDF + CSV bundle: line-by-line totals mapped to IRS Schedule C lines, plus the source detail your accountant can audit. Send it directly from the share sheet.</p>
-  </div>
-
-  <div class="faq">
-    <strong>Will my data sync across iPhone and iPad?</strong>
-    <p>HaulLedger is currently iPhone-only. If you enable iCloud sync, your data will appear on any future HaulLedger devices signed in to the same iCloud account.</p>
-  </div>
-
-  <div class="faq">
-    <strong>Is HaulLedger a substitute for a CPA?</strong>
-    <p>No. HaulLedger is a tracker. It produces clean numbers; a licensed accountant or tax professional should review and file your return. Per-diem rates, IFTA rates, and Schedule C rules change — verify with your CPA before filing.</p>
-  </div>
-
-  <nav aria-label="Site" style="margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(10,26,28,0.10); display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px;">
-    <a href="https://alexandra767.github.io/haulledger-site/">← HaulLedger home</a>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="terms.html">Terms of Use</a>
-    <a href="mailto:gigledger.help@gmail.com">Contact</a>
-  </nav>
-</div>
+</footer>
 </body>
 </html>
